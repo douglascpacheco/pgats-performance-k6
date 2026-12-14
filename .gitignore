@@ -1,0 +1,6 @@
+api/node_modules/
+*.log
+!evidencias/modelo-fechado.log
+!evidencias/modelo-aberto.log
+reports/*.tmp.html
+evidencias/*.png

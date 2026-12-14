@@ -1,14 +1,15 @@
 # Testes de performance com k6
 
-Projeto para testar a [API de eCommerce do professor](https://github.com/tiagotaq/ecommerce_performance_lab_api). A cópia oficial está em `api/` e não foi alterada.
+Projeto para testar a [API de eCommerce do professor](https://github.com/tiagotaq/ecommerce_performance_lab_api). A API não faz parte desta entrega; use o repositório oficial.
 
 ## Preparar e executar
 
 Requisitos: Node.js, npm e k6.
 
-Inicie a API em um terminal, na pasta do projeto:
+Clone e inicie a API oficial em um terminal:
 
 ```powershell
+git clone https://github.com/tiagotaq/ecommerce_performance_lab_api.git api
 cd api
 npm install
 npm start
@@ -70,5 +71,4 @@ Os checks passaram em 100%. As duas rotas passaram de 400 ms. Os thresholds de d
 
 Os logs e dashboards refletem os scripts usados nas execuções, arquivados em `evidencias/scripts-executados/`. Esses scripts usavam `<`. Os scripts atuais usam `<=`, conforme os limites inclusivos do enunciado. As durações observadas passaram de 400 ms e a taxa de erros foi 0%, então essa correção não muda o resultado.
 
-O relatório do bônus está em [`evidencias/bonus.md`](evidencias/bonus.md) e em [PDF](evidencias/bonus.pdf).
-
+O relatório do bônus está em [`evidencias/bonus.md`](evidencias/bonus.md).

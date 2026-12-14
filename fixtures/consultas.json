@@ -1,0 +1,10 @@
+[
+  {
+    "endpoint": "products",
+    "path": "/products?category=Computers&page=1&limit=10"
+  },
+  {
+    "endpoint": "search_products",
+    "path": "/search/products?q=Notebook&page=1&limit=10"
+  }
+]
